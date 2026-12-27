@@ -47,13 +47,13 @@ print()
 
 if event == mutually_exclusive:
 if answer == 3:
-print("You guessed it right!")
-print()
-print()
-return "correct"
-else:
-print("Your answer is wrong")
-print()
+        print("You guessed it right!")
+        print()
+        print()
+        return "correct"
+    else:
+        print("Your answer is wrong")
+        print()
 print()
 return "wrong"
 
